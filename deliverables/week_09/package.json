@@ -1,0 +1,15 @@
+{
+  "name": "week_09",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5"
+  },
+  "scripts": {
+    "test": "node test.ts",
+    "install-skill": "mkdir -p ~/.openclaw/workspace/coordinator/skills/orchestrate && cp SKILL.md intent.ts agents.ts orchestrate.ts test.ts package.json package-lock.json tsconfig.json ~/.openclaw/workspace/coordinator/skills/orchestrate/ && rm -rf ~/.openclaw/workspace/coordinator/skills/orchestrate/node_modules && cp -a node_modules ~/.openclaw/workspace/coordinator/skills/orchestrate/"
+  }
+}
