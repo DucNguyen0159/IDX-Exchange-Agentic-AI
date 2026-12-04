@@ -15,7 +15,8 @@ deliverables/
   week_07/   hybrid recommendations with sold-comp price checks
   week_08/   RAG knowledge assistant for MLS terms and fields
   week_09/   multi-agent orchestrator across search, market, recommend, RAG
-  week_10/ ... week_12/   upcoming weekly deliverables
+  week_10/   WhatsApp layer over the Week 9 orchestrator
+  week_11/ ... week_12/   upcoming weekly deliverables
 scripts/
   check_secrets.sh   pre-push safety check
 requirements.txt     Python dependencies
@@ -65,3 +66,4 @@ Developed on Ubuntu 22.04 (WSL) with Python 3.10.
 | [Week 7](deliverables/week_07/README.md) | Hybrid recommendations with sold-comp price checks |
 | [Week 8](deliverables/week_08/README.md) | RAG knowledge assistant for MLS terms and fields |
 | [Week 9](deliverables/week_09/README.md) | Multi-agent orchestrator across search, market, recommend, RAG |
+| [Week 10](deliverables/week_10/README.md) | WhatsApp layer over the Week 9 orchestrator |

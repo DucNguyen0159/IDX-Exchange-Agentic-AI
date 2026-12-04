@@ -1,0 +1,43 @@
+{
+  "userId": "henry",
+  "message": "Find me affordable homes in Pasadena and tell me whether prices are rising.",
+  "intent": "mixed",
+  "result": {
+    "summary": {
+      "city": "Pasadena",
+      "listingCount": 10,
+      "medianClosePrice": 1292385,
+      "trendChangePct": 17.7,
+      "monthsOfSupply": 6.7
+    },
+    "listings": {
+      "count": 10,
+      "cards": [
+        {
+          "address": "1115 Cordova Street 123",
+          "city": "Pasadena",
+          "price": 369900,
+          "beds": 0,
+          "baths": "1.0",
+          "sqft": 481
+        },
+        {
+          "address": "972 E California 307",
+          "city": "Pasadena",
+          "price": 385000,
+          "beds": 0,
+          "baths": "1.0",
+          "sqft": 555
+        },
+        {
+          "address": "2386 E Del Mar Boulevard 112",
+          "city": "Pasadena",
+          "price": 415000,
+          "beds": 1,
+          "baths": "1.0",
+          "sqft": 885
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "week_10",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5"
+  },
+  "scripts": {
+    "install-skill": "mkdir -p ~/.openclaw/workspace/coordinator/skills/whatsapp-assistant && cp SKILL.md format.ts whatsapp.ts sample-mixed.json package.json package-lock.json tsconfig.json ~/.openclaw/workspace/coordinator/skills/whatsapp-assistant/ && rm -rf ~/.openclaw/workspace/coordinator/skills/whatsapp-assistant/node_modules && cp -a node_modules ~/.openclaw/workspace/coordinator/skills/whatsapp-assistant/"
+  }
+}
