@@ -16,7 +16,8 @@ deliverables/
   week_08/   RAG knowledge assistant for MLS terms and fields
   week_09/   multi-agent orchestrator across search, market, recommend, RAG
   week_10/   WhatsApp layer over the Week 9 orchestrator
-  week_11/ ... week_12/   upcoming weekly deliverables
+  week_11/   email agents with draft-then-approve gate and safety guardrails
+  week_12/   upcoming weekly deliverable
 scripts/
   check_secrets.sh   pre-push safety check
 requirements.txt     Python dependencies
@@ -67,3 +68,4 @@ Developed on Ubuntu 22.04 (WSL) with Python 3.10.
 | [Week 8](deliverables/week_08/README.md) | RAG knowledge assistant for MLS terms and fields |
 | [Week 9](deliverables/week_09/README.md) | Multi-agent orchestrator across search, market, recommend, RAG |
 | [Week 10](deliverables/week_10/README.md) | WhatsApp layer over the Week 9 orchestrator |
+| [Week 11](deliverables/week_11/README.md) | Email agents with draft-then-approve gate and safety guardrails |

@@ -1,0 +1,18 @@
+{
+  "name": "week_11",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.ts",
+    "install-skill": "mkdir -p ~/.openclaw/workspace/coordinator/skills/email-assistant && cp SKILL.md draft.ts env.ts send.ts guardrails.ts db.ts reportFormat.ts marketReport.ts test.ts package.json package-lock.json tsconfig.json ~/.openclaw/workspace/coordinator/skills/email-assistant/ && rm -rf ~/.openclaw/workspace/coordinator/skills/email-assistant/node_modules && cp -a node_modules ~/.openclaw/workspace/coordinator/skills/email-assistant/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/nodemailer": "^8.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.6",
+    "nodemailer": "^10.6.6"
+  }
+}

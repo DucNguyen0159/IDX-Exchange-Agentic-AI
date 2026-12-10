@@ -37,3 +37,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Week 11 email drafts (contain recipient addresses)
+deliverables/week_11/outbox/
