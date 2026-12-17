@@ -75,7 +75,7 @@ Use three terminals. Credentials stay in `~/projects/idx_ai/.env` (outside this 
 sudo service mysql start
 ```
 
-Database `idx_exchange`. Active listings are in `rets_property`. Sold comps are in `california_sold`.
+The database is the one named by `MYSQL_DATABASE` in `.env`. Active listings are in `rets_property`. Sold comps are in `california_sold`.
 
 **2. Gateway**
 
@@ -85,7 +85,7 @@ Leave this terminal open:
 openclaw gateway
 ```
 
-Dashboard: `http://localhost:18789`
+Dashboard: the gateway page on port `18789`.
 
 **3. Coordinator**
 
