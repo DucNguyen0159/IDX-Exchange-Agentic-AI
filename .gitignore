@@ -40,3 +40,7 @@ desktop.ini
 
 # Week 11 email drafts (contain recipient addresses)
 deliverables/week_11/outbox/
+
+# Week 12 personal talk tracks
+deliverables/week_12/demo-script.md
+deliverables/week_12/backup-script.md

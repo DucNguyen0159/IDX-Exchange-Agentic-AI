@@ -17,7 +17,7 @@ deliverables/
   week_09/   multi-agent orchestrator across search, market, recommend, RAG
   week_10/   WhatsApp layer over the Week 9 orchestrator
   week_11/   email agents with draft-then-approve gate and safety guardrails
-  week_12/   upcoming weekly deliverable
+  week_12/   capstone: startup, architecture, field notes, and reflection
 scripts/
   check_secrets.sh   pre-push safety check
 requirements.txt     Python dependencies
@@ -69,3 +69,4 @@ Developed on Ubuntu 22.04 (WSL) with Python 3.10.
 | [Week 9](deliverables/week_09/README.md) | Multi-agent orchestrator across search, market, recommend, RAG |
 | [Week 10](deliverables/week_10/README.md) | WhatsApp layer over the Week 9 orchestrator |
 | [Week 11](deliverables/week_11/README.md) | Email agents with draft-then-approve gate and safety guardrails |
+| [Week 12](deliverables/week_12/README.md) | Capstone: startup, architecture, field notes, and reflection |
